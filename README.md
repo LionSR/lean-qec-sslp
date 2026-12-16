@@ -119,3 +119,11 @@ lake build
 ```
 
 On a fresh machine, the first build downloads `mathlib` into `.lake/`.
+
+## Citation
+
+If you use these nonadditive quantum codes or Lean 4 formalizations, use GitHub's **Cite this repository** button (backed by [`CITATION.cff`](CITATION.cff)) or cite the published paper:
+
+> X. He, S. Lu, and B. Zeng, *Lean-Verified Discovery of Exact Nonadditive Quantum Codes with Artificial Intelligence Assistants*, **PRX Intelligence** 1, 023018 (2026), [doi:10.1103/vn2w-p188](https://doi.org/10.1103/vn2w-p188) ([arXiv:2510.20728](https://arxiv.org/abs/2510.20728)).
+
+See reception and downstream work at [sirui-lu.com/projects/lean-qec-sslp/impact/](https://sirui-lu.com/projects/lean-qec-sslp/impact/).
