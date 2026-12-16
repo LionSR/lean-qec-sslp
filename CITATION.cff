@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Lean-Verified Discovery of Exact Nonadditive Quantum Codes with Artificial Intelligence Assistants"
+message: "If you use these quantum codes or Lean 4 formalizations, please cite the PRX Intelligence paper."
+type: software
+authors:
+  - family-names: He
+    given-names: Xi
+  - family-names: Lu
+    given-names: Sirui
+    affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"
+  - family-names: Zeng
+    given-names: Bei
+repository-code: "https://github.com/LionSR/lean-qec-sslp"
+date-released: "2026-11-25"
+keywords:
+  - quantum error correction
+  - nonadditive quantum codes
+  - Lean 4
+  - multi-agent systems
+preferred-citation:
+  type: article
+  title: "Lean-Verified Discovery of Exact Nonadditive Quantum Codes with Artificial Intelligence Assistants"
+  authors:
+    - family-names: He
+      given-names: Xi
+    - family-names: Lu
+      given-names: Sirui
+    - family-names: Zeng
+      given-names: Bei
+  journal: "PRX Intelligence"
+  volume: 1
+  issue: 2
+  start: "023018"
+  year: 2026
+  doi: "10.1103/vn2w-p188"
+  url: "https://doi.org/10.1103/vn2w-p188"
