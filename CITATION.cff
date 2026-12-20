@@ -11,6 +11,8 @@ authors:
   - family-names: Zeng
     given-names: Bei
 repository-code: "https://github.com/LionSR/lean-qec-sslp"
+license: Apache-2.0
+version: "1.0.0"
 date-released: "2026-11-25"
 keywords:
   - quantum error correction
